@@ -17,5 +17,5 @@ A C-based Data Structures & Algorithms (DSA) project developed during my 1st yea
 
 ## How to Compile & Run
 ```bash
-gcc main.c -o simulator
+gcc sat_pkt_data_rout_sim.c -o simulator
 ./simulator
